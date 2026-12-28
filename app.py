@@ -77,16 +77,19 @@ def prompt_TARS(prompt, role="You are a helpful AI Assistant named TARS, created
                 {"role":"user","content":f"{prompt}"},
             ], stream=True
         )
+        
+        response_list = []
+        
         for chunk in response:
             delta = chunk.choices[0].delta.content
             if delta:
-                console.print(f"[bold cyan]{delta}[/bold cyan]", end="")
+                response_list.append(f"{delta}")
+        console.print(Panel.fit(Align.center(f"{"".join(response_list)}"), title="T.A.R.S",border_style="cyan",padding=(1,2)))
     except RateLimitError:
         console.print("[bold yellow]Rate limit hit![/bold yellow] Free models have per-minute limits—wait a few seconds and try again.")
     print()
 def main():
     open_TARS()
-
     console.print("[bold bright_yellow] Start TARS | Connect TARS to External Device | Edit TARS Config | Exit [/bold bright_yellow] [dim] Case-Sensitive [/dim]")
     while True:
         try:
@@ -104,7 +107,10 @@ def main():
                         model = choice_model       
                         time.sleep(2)
                         console.print(f"[green]✓ Model: {model}![/green]")      
-            if user_input == "/exit" or user_input == "Exit":
+            if user_input == "/exit" or user_input == "Exit" or user_input == "exit":
+                exit_title = pyfiglet.figlet_format("GOOD-BYE!", font="slant")
+                console.print(f"[bold green]{exit_title}[/bold green]")
+                console.print(f"[italic white]Thank you for using openTARS! www.cd-us.site[/italic white]")
                 break
             elif user_input == "/clear":
                 console.clear()
@@ -122,9 +128,15 @@ def main():
                     console.print("[italic red]Use '/Start TARS' First![/italic red] [dim] This is an authentication method used to attempt to block bots from spamming the program. This can be disabled in the source code! [/dim]")
                 else:
                     while True:
-                        console.print(f"[bold green] Ready to Prompt TARS, using current config: model: {model}.")
+                        op_var = 1
+                        if op_var == 1:
+                            console.print(f"[bold green] Ready to Prompt TARS, using current config: model: {model}.")
+                            op_var += 1
                         prompt = session.prompt("Enter Prompt: ", is_password=False)
                         if prompt == "Exit" or prompt == "/exit" or prompt == "exit":
+                            exit_title = pyfiglet.figlet_format("MAIN MENU", font="slant")
+                            console.print(f"[bold green]{exit_title}[/bold green]")
+                            console.print("[bold white] Start TARS (Already Active) | Connect TARS to External Device | Edit TARS Config | Exit[/bold white]")
                             break
                         else:
                             prompt_TARS(prompt)
@@ -138,5 +150,3 @@ def main():
     
 if __name__ == "__main__":
     main()
-    
-    
