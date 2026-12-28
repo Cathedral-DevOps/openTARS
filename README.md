@@ -1,6 +1,6 @@
-Welcome to openJARVIS, a projected created by me (cerule). 
+**Welcome to openTARS, a projected created by me (cerule). **
 Purposes:
-- User friendly CLI for OpenRouter models, with a touch of fun (the JARVIS-ness)
+- User friendly CLI for OpenRouter models, with a touch of fun (the TARS-ness)
 - Editable config for running whatever model and endpoint you want, in case you don't like openrouter
 
 Getting Started
@@ -18,10 +18,10 @@ Step 3. (Python must be installed first) run **pip install -r requirements.txt**
 Step 4. Run **python app.py**
 Step 5. Follow the prompts in the program, in case you need help, refer to this setup guide:
 
-1. **/Start JARVIS**
-2. **/prompt** Enter what you want to ask. I recommend starting with "Hello, JARVIS" in case the output is confusing to you.
+1. **/Start TARS**
+2. **/prompt** Enter what you want to ask. I recommend starting with "Hello, TARS" in case the output is confusing to you.
 3. Paste your API Key (Stored locally, on your machine).
-4. JARVIS (using the nemotron free model) will respond.
+4. TARS (using the nemotron free model) will respond.
 
 Changing the model.
 
@@ -30,6 +30,13 @@ From the main menu, enter /config
 2. enter the route of your prompt. Example: nvidia/nemotron-3.5-super-vl:free
 3. Enter
 4. You are good to go!
+
+**What's coming**
+- full agent functionality (basically gpt skydive but open source)
+- audio chat
+- TARS HUD?
+- and more!
+  really depends on if I decide to continue this or not. God Bless!
 
 **Some features are not yet integrated, such as updating the endpoint. Please use this program with Openrouter until the v0.1.1 release!**
 
