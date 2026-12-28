@@ -1,4 +1,4 @@
-Welcome to openJARVIS, a projected created by me (cerule). 
+**Welcome to openJARVIS, a projected created by me (cerule). **
 Purposes:
 - User friendly CLI for OpenRouter models, with a touch of fun (the JARVIS-ness)
 - Editable config for running whatever model and endpoint you want, in case you don't like openrouter
@@ -30,6 +30,13 @@ From the main menu, enter /config
 2. enter the route of your prompt. Example: nvidia/nemotron-3.5-super-vl:free
 3. Enter
 4. You are good to go!
+
+**What's coming**
+- full agent functionality (basically gpt skydive but open source)
+- audio chat
+- JARVIS HUD?
+- and more!
+  really depends on if I decide to continue this or not. God Bless!
 
 **Some features are not yet integrated, such as updating the endpoint. Please use this program with Openrouter until the v0.1.1 release!**
 
