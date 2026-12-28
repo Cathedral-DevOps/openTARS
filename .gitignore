@@ -1,3 +1,5 @@
 .env
 .venv/
 .openjarvis-history
+.openTARS-history
+tars.jpg
